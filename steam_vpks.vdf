@@ -1,0 +1,17 @@
+"steam_vpks"
+{
+	"spewfileio" "true"
+	"mount"
+	{
+		"vpk" "vpks/depot_206" // Base Source Shared Materials
+		"vpk" "vpks/depot_207" // Base Source Shared Models
+		"vpk" "vpks/depot_208" // Base Source Shared Sounds
+		"vpk" "vpks/depot_212" // Base Source Engine 2 (Source 2006 assets)
+		"vpk" "vpks/depot_213" // HL2: Episode One shared
+		"vpk" "vpks/depot_215" // Source Engine Test shared
+		"vpk" "vpks/depot_308"
+		"vpk" "vpks/depot_309"
+		"vpk" "vpks/depot_381" // Episode One content + HL2 VCDs (mislabeled as Episode 1 French)
+		// other vpks can be mounted here as well
+	}
+}
